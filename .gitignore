@@ -37,10 +37,22 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Data files (optional - uncomment if you don't want to commit data)
-# data_combined/
-# features/
-# models/
+# Data files
+data_combined/
+features/
+models/
+*.pkl
+*.txt
+*.csv
+*.json
+
+# Documentation files (explanations, not needed in repo)
+*_SUMMARY.md
+*_EXPLANATION.md
+*_ANALYSIS.md
+*_COMPARISON.md
+*_POTENTIAL.md
+WHAT_IS_*.md
 
 # Jupyter Notebook
 .ipynb_checkpoints
@@ -51,4 +63,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+
 
